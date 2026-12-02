@@ -33,8 +33,6 @@ for dish in dishes:
     print(str(count) + ". " + dish)
 
 
-# Question 2 - Price Calculation
-
 prices = [40, 60, 15, 70, 120, 80, 65, 50]
 
 total = 0
@@ -50,8 +48,6 @@ print("\nTotal Price: ₹" + str(total))
 print("Dishes Above ₹60: " + str(costly_count))
 
 
-# Question 3 - Weekly Offers
-
 print("\n----- WEEKLY OFFERS -----")
 
 for day in range(1, 7):
@@ -59,7 +55,6 @@ for day in range(1, 7):
     print("Day " + str(day) + ": ₹" + str(discount) + " off")
 
 
-# Question 4 - Count Vowels and Spaces
 
 board_name = "Sunrise College Canteen"
 
